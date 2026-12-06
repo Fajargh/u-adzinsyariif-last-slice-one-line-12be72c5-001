@@ -1,0 +1,3 @@
+# Strategy
+
+The line dodges the obvious cold-cheese / nobody-loves-me complaint by giving the abandoned slice an unlikely companion: the fridge light. The setup ("alone in this box so long") establishes the slice, the box, and the long night; the middle turn ("on first-name terms — it calls me Crust") is the surprise friendship with an inanimate detail; the punch ("it's the only one who ever came back") lands on the people who closed the lid and never returned. One voice, one line, concrete detail (box, fridge light), and a fresh angle that fits the judge brief's priorities in order: clearly about that slice, witty, punchy, concrete, fresh.
